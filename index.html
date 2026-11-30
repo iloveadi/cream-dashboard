@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>크림 통합 관제 — 채널 대시보드</title>
+<meta name="description" content="크림·콩·웅님이 운영하는 블로그·웹앱·SNS 23개 채널의 발행 현황을 실시간으로 모아 보는 관제 대시보드." />
+<meta name="theme-color" content="#FAF9F6" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<link rel="icon" type="image/png" href="icon-192.png" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<a class="skip" href="#channels">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">C</span>
+      <div class="brand-text">
+        <h1>크림 통합 관제</h1>
+        <p class="tagline">크림 · 콩 · 웅님 채널 <span id="brandChannels">—</span>곳을 한 화면에서</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <p class="stamp">
+        <span class="dot-live" aria-hidden="true"></span>
+        <span id="stampText">데이터 불러오는 중…</span>
+      </p>
+      <button id="refreshBtn" class="btn" type="button" title="data.json 다시 읽기">
+        <span aria-hidden="true">↻</span> 새로고침
+      </button>
+      <button id="themeBtn" class="btn icon" type="button" aria-pressed="false" aria-label="다크 모드로 전환">
+        <span id="themeIcon" aria-hidden="true">☾</span>
+        <span class="sr-only">테마 전환</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 요약 KPI -->
+  <section class="wrap kpi-section" aria-labelledby="kpiTitle">
+    <h2 id="kpiTitle" class="sr-only">요약 지표</h2>
+    <div class="kpi-grid" id="kpiGrid">
+      <article class="kpi">
+        <p class="kpi-label">전체 채널</p>
+        <p class="kpi-value"><span id="kpiChannels">—</span><span class="unit">곳</span></p>
+        <p class="kpi-sub" id="kpiChannelsSub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">누적 공개 글 <span class="hint">블로그·티스토리</span></p>
+        <p class="kpi-value"><span id="kpiPosts">—</span><span class="unit">편</span></p>
+        <p class="kpi-sub" id="kpiPostsSub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">오늘 발행 <span class="hint" id="kpiTodayDate"></span></p>
+        <p class="kpi-value"><span id="kpiToday">—</span><span class="unit">편</span></p>
+        <p class="kpi-sub" id="kpiTodaySub">—</p>
+      </article>
+      <article class="kpi">
+        <p class="kpi-label">정상 응답 채널</p>
+        <p class="kpi-value"><span id="kpiOk">—</span><span class="unit">/ <span id="kpiOkTotal">—</span></span></p>
+        <p class="kpi-sub" id="kpiOkSub">—</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 필터 -->
+  <section class="wrap filters" aria-label="채널 필터">
+    <div class="filter-row">
+      <div class="filter-group" role="group" aria-label="담당자">
+        <span class="filter-label">담당</span>
+        <div class="chips" id="ownerChips"></div>
+      </div>
+      <div class="filter-group" role="group" aria-label="플랫폼">
+        <span class="filter-label">플랫폼</span>
+        <div class="chips" id="platformChips"></div>
+      </div>
+      <div class="filter-group search-group">
+        <label class="filter-label" for="searchInput">검색</label>
+        <input id="searchInput" type="search" placeholder="채널명 · 글 제목 · 메모" autocomplete="off" />
+      </div>
+    </div>
+    <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+  </section>
+
+  <!-- 채널 카드 -->
+  <section class="wrap" id="channels" aria-labelledby="channelsTitle">
+    <div class="section-head">
+      <h2 id="channelsTitle"><span class="num">01</span> 채널 현황</h2>
+      <p class="section-meta" id="channelsMeta">HTTP 상태 · 글 수 · 최신 글</p>
+    </div>
+    <div class="card-grid" id="cardGrid"></div>
+    <p class="empty" id="emptyState" hidden>조건에 맞는 채널이 없습니다. 필터를 바꿔 보세요.</p>
+  </section>
+
+  <!-- 타임라인 -->
+  <section class="wrap timeline-section" aria-labelledby="tlTitle">
+    <div class="section-head">
+      <h2 id="tlTitle"><span class="num">02</span> 최근 발행 타임라인</h2>
+      <p class="section-meta" id="tlMeta">모든 채널의 최신 글을 발행일 내림차순으로</p>
+    </div>
+    <ol class="timeline" id="timeline"></ol>
+    <button class="btn wide" id="timelineMore" type="button" hidden>더 보기</button>
+  </section>
+
+  <footer class="wrap footer">
+    <div class="footer-col">
+      <h3>집계 기준</h3>
+      <ul id="notesList"></ul>
+    </div>
+    <div class="footer-col">
+      <h3>갱신</h3>
+      <p><code>python3 update.py</code> 를 실행하면 각 채널의 공개 피드·사이트맵·HTTP 상태를 다시 조회해 <code>data.json</code> 을 갱신합니다.</p>
+      <p class="muted" id="footerStamp">—</p>
+    </div>
+  </footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

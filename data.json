@@ -1,0 +1,2158 @@
+{
+  "generated_at": "2026-12-01T03:59:52+09:00",
+  "generated_at_label": "2026-12-01 (화) 03:59:52 KST",
+  "collect_seconds": 2.4,
+  "window": {
+    "today": "2026-12-01",
+    "last24h_from": "2026-11-30T03:59:52+09:00",
+    "feed_window_note": "각 채널 피드의 최근 글만 집계합니다 (Blogger 최대 20건, Tistory RSS 20건 이내)."
+  },
+  "summary": {
+    "channels": 23,
+    "channels_ok": 22,
+    "channels_warn": 1,
+    "channels_error": 0,
+    "channels_counted": 19,
+    "total_posts": 1660,
+    "total_posts_by_platform": {
+      "티스토리": 246,
+      "블로그스팟": 319,
+      "워드프레스": 9,
+      "네이버": 1086
+    },
+    "total_posts_blog_tistory": 565,
+    "posts_today": 3,
+    "posts_24h": 61,
+    "by_owner": {
+      "크림": 6,
+      "콩": 12,
+      "웅님": 5
+    }
+  },
+  "channels": [
+    {
+      "id": "sajagu",
+      "name": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "url": "https://sajagu.com",
+      "memo": "애드센스 심사중 · 매거진 홈 개편 완료",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 1704,
+      "post_count": 54,
+      "count_basis": "sitemap.xml 공개 글",
+      "latest_post_at": "2026-11-30T14:00:30+09:00",
+      "posts": [
+        {
+          "title": "휴대폰 사진 정리, 지우기 전에 백업부터 — 저장공간 비우는 순서",
+          "link": "https://sajagu.com/entry/%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC-%EC%A7%80%EC%9A%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B0%B1%EC%97%85%EB%B6%80%ED%84%B0-%E2%80%94-%EC%A0%80%EC%9E%A5%EA%B3%B5%EA%B0%84-%EB%B9%84%EC%9A%B0%EB%8A%94-%EC%88%9C%EC%84%9C",
+          "published": "2026-11-30T14:00:30+09:00",
+          "channel_id": "sajagu"
+        },
+        {
+          "title": "연말정산 의료비 세액공제, 12월에 몰아 쓰기 전에 확인할 3가지",
+          "link": "https://sajagu.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%9D%98%EB%A3%8C%EB%B9%84-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-12%EC%9B%94%EC%97%90-%EB%AA%B0%EC%95%84-%EC%93%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%A0-3%EA%B0%80%EC%A7%80",
+          "published": "2026-11-30T12:00:26+09:00",
+          "channel_id": "sajagu"
+        },
+        {
+          "title": "로봇청소기 vs 무선 청소기, 뭘 먼저 살까? 집 구조로 고르는 기준",
+          "link": "https://sajagu.com/entry/robot-vacuum-vs-cordless-vacuum",
+          "published": "2026-11-30T10:00:37+09:00",
+          "channel_id": "sajagu"
+        },
+        {
+          "title": "《마인드셋》 3분 요약, \"너는 똑똑해\"가 아이를 망치는 이유",
+          "link": "https://sajagu.com/entry/mindset-3min-summary",
+          "published": "2026-11-30T08:00:29+09:00",
+          "channel_id": "sajagu"
+        },
+        {
+          "title": "휴대폰 화면을 TV로 — 스마트뷰·미라캐스트·크롬캐스트, 되는 것과 안 되는 것",
+          "link": "https://sajagu.com/entry/phone-screen-to-tv-smartview",
+          "published": "2026-11-30T06:00:14+09:00",
+          "channel_id": "sajagu"
+        },
+        {
+          "title": "연금저축·IRP 900만 원, 12월 31일 전에 채우면 세금 148만 원 돌려받습니다",
+          "link": "https://sajagu.com/entry/pension-savings-irp-tax-credit-900",
+          "published": "2026-11-30T04:00:27+09:00",
+          "channel_id": "sajagu"
+        }
+      ],
+      "notes": [
+        "사이트맵 글 lastmod 최신 2026-11-30 14:01"
+      ],
+      "errors": []
+    },
+    {
+      "id": "119pecha",
+      "name": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "url": "https://119pecha.tistory.com",
+      "memo": "크림 직접 운영",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 1224,
+      "post_count": 189,
+      "count_basis": "sitemap.xml 공개 글",
+      "latest_post_at": "2026-11-30T14:00:22+09:00",
+      "posts": [
+        {
+          "title": "폐차 서류 준비물 — 등록증·번호판·위임장, 말소까지 한 번에 (119폐차)",
+          "link": "https://119pecha.tistory.com/191",
+          "published": "2026-11-30T14:00:22+09:00",
+          "channel_id": "119pecha"
+        },
+        {
+          "title": "폐차 맡기기 전 업체 등록부터 — 폐차인수증명서와 말소 확인 (119폐차)",
+          "link": "https://119pecha.tistory.com/190",
+          "published": "2026-11-30T12:00:56+09:00",
+          "channel_id": "119pecha"
+        },
+        {
+          "title": "자동차세 연납한 차, 폐차하면 남은 세금 돌려받는 방법 (119폐차)",
+          "link": "https://119pecha.tistory.com/189",
+          "published": "2026-11-30T10:00:39+09:00",
+          "channel_id": "119pecha"
+        },
+        {
+          "title": "검사 기간 지난 차, 과태료 얼마 붙고 폐차는 어떻게 될까 (119폐차)",
+          "link": "https://119pecha.tistory.com/188",
+          "published": "2026-11-30T08:00:27+09:00",
+          "channel_id": "119pecha"
+        },
+        {
+          "title": "폐차 전 등록원부 3분 확인 — 갑부·을부에서 압류와 저당을 읽는 법 (119폐차)",
+          "link": "https://119pecha.tistory.com/187",
+          "published": "2026-11-30T06:00:39+09:00",
+          "channel_id": "119pecha"
+        },
+        {
+          "title": "번호판이 없거나 잃어버린 차, 폐차할 수 있을까? 분실신고부터 말소까지 순서 (119폐차)",
+          "link": "https://119pecha.tistory.com/186",
+          "published": "2026-11-30T04:00:34+09:00",
+          "channel_id": "119pecha"
+        }
+      ],
+      "notes": [
+        "사이트맵 글 lastmod 최신 2026-11-30 19:39"
+      ],
+      "errors": []
+    },
+    {
+      "id": "pechaboss",
+      "name": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://pechaboss.blogspot.com",
+      "memo": "폐차대장 · 블로그스팟",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 311,
+      "post_count": 23,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-29T15:00:00+09:00",
+      "posts": [
+        {
+          "title": "2026 건설기계(굴착기·지게차·덤프트럭) 폐차·등록말소 총정리 (30일 기한·번호판 반납·과태료)",
+          "link": "https://pechaboss.blogspot.com/2026/11/construction-machinery-registration-cancellation-guide-2026.html",
+          "published": "2026-11-29T15:00:00+09:00",
+          "channel_id": "pechaboss"
+        },
+        {
+          "title": "2026 렌터카·리스차 폐차 총정리 (전손 부담·명의·정산·번호판 '허')",
+          "link": "https://pechaboss.blogspot.com/2026/11/rental-lease-car-scrapping-guide-2026_0330615704.html",
+          "published": "2026-11-29T10:00:00+09:00",
+          "channel_id": "pechaboss"
+        },
+        {
+          "title": "2026 이륜차(오토바이) 폐차·사용폐지 신고 총정리 (번호판 반납·서류·과태료)",
+          "link": "https://pechaboss.blogspot.com/2026/11/motorcycle-scrapping-use-cancellation-guide-2026.html",
+          "published": "2026-11-29T07:00:00+09:00",
+          "channel_id": "pechaboss"
+        },
+        {
+          "title": "2026 DPF(저감장치) 부착 경유차 폐차 총정리 (장치 반납·보조금 회수·말소 주의사항)",
+          "link": "https://pechaboss.blogspot.com/2026/11/dpf-device-car-scrapping-return-guide-2026.html",
+          "published": "2026-11-28T11:58:07+09:00",
+          "channel_id": "pechaboss"
+        },
+        {
+          "title": "2026 LPG 차량 폐차 절차 및 봄베(가스통) 처리 총정리 (LPG 개조 차량·보상금 차이까지)",
+          "link": "https://pechaboss.blogspot.com/2026/11/lpg-car-scrapping-tank-procedure-guide-2026.html",
+          "published": "2026-11-27T07:00:00+09:00",
+          "channel_id": "pechaboss"
+        },
+        {
+          "title": "2026 자차보험 전손처리 vs 직접 폐차 손익 비교 (사고차 잔존물·보험금·환급 총정리)",
+          "link": "https://pechaboss.blogspot.com/2026/11/total-loss-insurance-vs-direct-scrapping-guide-2026.html",
+          "published": "2026-11-26T23:16:21+09:00",
+          "channel_id": "pechaboss"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "desktoolsrun",
+      "name": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://desktoolsrun.blogspot.com",
+      "memo": "desktools.run 연동 블로그",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 255,
+      "post_count": 29,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-29T15:00:00+09:00",
+      "posts": [
+        {
+          "title": "정규식이 안 맞을 때: 전화번호·이메일 패턴을 눈으로 고치는 정규표현식 테스터 사용법",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/regex-tester-pattern-debug-guide.html",
+          "published": "2026-11-29T15:00:00+09:00",
+          "channel_id": "desktoolsrun"
+        },
+        {
+          "title": "엑셀 CSV를 JSON으로 바꾸는 법: 5,000행 0.26초, 서버 전송 없이",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/csv-to-json-convert-excel-guide.html",
+          "published": "2026-11-29T10:00:00+09:00",
+          "channel_id": "desktoolsrun"
+        },
+        {
+          "title": "받은 파일이 원본 그대로인지 확인하는 법: MD5·SHA-256 체크섬 검사",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/hash-generator-md5-sha256-checksum-guide.html",
+          "published": "2026-11-29T07:00:00+09:00",
+          "channel_id": "desktoolsrun"
+        },
+        {
+          "title": "계약서·원고 두 벌 비교: 바뀐 줄만 골라 보는 텍스트 비교기 사용법",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/text-diff-compare-two-texts-guide.html",
+          "published": "2026-11-28T19:49:30+09:00",
+          "channel_id": "desktoolsrun"
+        },
+        {
+          "title": "마크다운 미리보기 사용법: 표·코드블록·중첩목록을 넣고 바로 확인하는 법",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/markdown-preview-table-code-guide.html",
+          "published": "2026-11-27T22:59:25+09:00",
+          "channel_id": "desktoolsrun"
+        },
+        {
+          "title": "색상 코드 변환기 사용법: HEX를 RGB·CMYK로 바꾸고 명암비 4.5:1 확인하기",
+          "link": "https://desktoolsrun.blogspot.com/2026/11/color-converter-hex-rgb-cmyk-guide.html",
+          "published": "2026-11-26T13:00:00+09:00",
+          "channel_id": "desktoolsrun"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "paperjoy",
+      "name": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://paperjoy-printables.blogspot.com",
+      "memo": "10~14호 한국어 전환 완료 · 1~9호 올스탑",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 291,
+      "post_count": 14,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-26T13:00:00+09:00",
+      "posts": [
+        {
+          "title": "무료 프린트 도안 | 정글·사파리 동물 입체 종이 도안 (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-jungle-safari-animals-coloring-cutout-sheets.html",
+          "published": "2026-11-26T13:00:00+09:00",
+          "channel_id": "paperjoy"
+        },
+        {
+          "title": "무료 프린트 도안 | 정원 곤충·나비 색칠공부 & 오리기 만들기 (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-garden-bugs-coloring-cutout-sheets.html",
+          "published": "2026-11-26T10:00:00+09:00",
+          "channel_id": "paperjoy"
+        },
+        {
+          "title": "무료 프린트 도안 | 로봇·장난감 색칠공부 & 오리기 만들기 (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-robots-toys-coloring-cutout-sheets.html",
+          "published": "2026-11-26T07:00:00+09:00",
+          "channel_id": "paperjoy"
+        },
+        {
+          "title": "Free Printable Cute Foods & Sweet Treats Coloring & Cutout Sheets (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-cute-foods-coloring-cutout-sheets.html",
+          "published": "2026-11-25T23:00:00+09:00",
+          "channel_id": "paperjoy"
+        },
+        {
+          "title": "무료 프린트 도안 | 별빛 공주 풀컬러 입체 종이인형 (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-starlight-princess-paper-doll-sheets.html",
+          "published": "2026-11-25T21:56:32+09:00",
+          "channel_id": "paperjoy"
+        },
+        {
+          "title": "Free Printable Magical Friends Coloring & Cutout Sheets (A4 PDF)",
+          "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-magical-friends-coloring-cutout-sheets.html",
+          "published": "2026-11-25T21:00:00+09:00",
+          "channel_id": "paperjoy"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "pechamarket_wp",
+      "name": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "url": "https://pechamarket.co.kr",
+      "memo": "pechamarket.co.kr · 폐차마켓 브랜드",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 2138,
+      "post_count": 9,
+      "count_basis": "WP REST X-WP-Total",
+      "latest_post_at": "2026-11-16T12:01:58+09:00",
+      "posts": [
+        {
+          "title": "캐피탈 저당권·할부 남은 차량 폐차 방법과 근저당 해지·차령초과말소 조건 총정리",
+          "link": "https://pechamarket.co.kr/capital-mortgage-release-car-scrapping-2026/",
+          "published": "2026-11-16T12:01:58+09:00",
+          "channel_id": "pechamarket_wp"
+        },
+        {
+          "title": "교통사고 대물 미수선 폐차와 고장차·침수차 처분 기준 총정리",
+          "link": "https://pechamarket.co.kr/accident-flood-broken-car-scrapping-2026/",
+          "published": "2026-11-15T14:38:06+09:00",
+          "channel_id": "pechamarket_wp"
+        },
+        {
+          "title": "법인 차량 폐차·폐업 법인차 말소 서류와 절차 총정리 (법인인감 없이 처리하는 법)",
+          "link": "https://pechamarket.co.kr/corporate-car-scrapping-documents-2026/",
+          "published": "2026-11-15T14:18:54+09:00",
+          "channel_id": "pechamarket_wp"
+        },
+        {
+          "title": "사망자 명의 상속폐차 절차·필요 서류 총정리 (상속포기·한정승인·협의분할까지)",
+          "link": "https://pechamarket.co.kr/inherited-car-scrapping-documents-guide-2026/",
+          "published": "2026-11-15T13:28:53+09:00",
+          "channel_id": "pechamarket_wp"
+        },
+        {
+          "title": "2026 노후경유차 4·5등급 조기폐차 지원금 조건 및 신청 절차 총정리",
+          "link": "https://pechamarket.co.kr/early-scrapping-subsidy-2026/",
+          "published": "2026-11-15T12:32:32+09:00",
+          "channel_id": "pechamarket_wp"
+        },
+        {
+          "title": "DPF 장착 차량 폐차 방법｜매연저감장치 반납과 보조금 환수",
+          "link": "https://pechamarket.co.kr/dpf-%ec%9e%a5%ec%b0%a9-%ec%b0%a8%eb%9f%89-%ed%8f%90%ec%b0%a8-%eb%b0%a9%eb%b2%95%ef%bd%9c%eb%a7%a4%ec%97%b0%ec%a0%80%ea%b0%90%ec%9e%a5%ec%b9%98-%eb%b0%98%eb%82%a9%ea%b3%bc-%eb%b3%b4%ec%a1%b0%ea%b8%88/",
+          "published": "2026-08-07T23:33:36+09:00",
+          "channel_id": "pechamarket_wp"
+        }
+      ],
+      "notes": [
+        "WP 날짜는 사이트 표준시(Asia/Seoul)로 해석"
+      ],
+      "errors": []
+    },
+    {
+      "id": "samhansigwigam",
+      "name": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://samhansigwigam.blogspot.com",
+      "memo": "12-01 09:00 「잡흥 其八」 예약 1편",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 209,
+      "post_count": 53,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T23:00:00+09:00",
+      "posts": [
+        {
+          "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
+          "published": "2026-11-30T23:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        },
+        {
+          "title": "잡흥 其七(雜興 其七) — 최유청, 근심한 눈썹을 접어 두는 봄",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-7.html",
+          "published": "2026-11-30T19:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        },
+        {
+          "title": "금상서소축산수도(金尙書所畜山水圖) — 홍간, 한 폭 그림에 천 리가 접혀 있다",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/hong-gan-geumsangseo-sansudo.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        },
+        {
+          "title": "잡흥 其六(雜興 其六) — 최유청, 배는 채우고 마음은 비우는 법",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-6.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        },
+        {
+          "title": "춘일(春日) — 정지상, 해를 머금은 강이 황금빛",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/jeong-jisang-chunil.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        },
+        {
+          "title": "강촌야흥(江村夜興) — 임규, 달 없는 밤에 들린 노래 한 가락",
+          "link": "https://samhansigwigam.blogspot.com/2026/11/im-gyu-gangchon-yaheung.html",
+          "published": "2026-11-30T11:00:00+09:00",
+          "channel_id": "samhansigwigam"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "saryo",
+      "name": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://saryo-dwipyeon.blogspot.com",
+      "memo": "콩 전담 · 사료(史料) 아카이브",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 323,
+      "post_count": 44,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T23:00:00+09:00",
+      "posts": [
+        {
+          "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
+          "published": "2026-11-30T23:00:00+09:00",
+          "channel_id": "saryo"
+        },
+        {
+          "title": "몇 만 리인지 모릅니다 — 1010년, 강을 건너간 사신의 혀",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/hagongjin-1010.html",
+          "published": "2026-11-30T21:00:00+09:00",
+          "channel_id": "saryo"
+        },
+        {
+          "title": "도랑에 버린 임금 — 642년, 다섯 칼을 찬 사람",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/yeongaesomun-642.html",
+          "published": "2026-11-30T19:00:00+09:00",
+          "channel_id": "saryo"
+        },
+        {
+          "title": "나선은 어떤 나라요 — 1654년, 실록에 한 줄로 남은 원정",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/naseon-1654.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "saryo"
+        },
+        {
+          "title": "활이 없다던 사수 — 1232년 처인성, 세 기록이 적은 한 사람",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/cheoinseong-1232.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "saryo"
+        },
+        {
+          "title": "바다에 묻으라 하신 임금 — 681년, 문무왕의 두 유언",
+          "link": "https://saryo-dwipyeon.blogspot.com/2026/11/munmuwang-681.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "saryo"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "baengnyeon",
+      "name": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://baengnyeon.blogspot.com",
+      "memo": "콩 전담 · 근현대 기록",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 244,
+      "post_count": 40,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T21:00:00+09:00",
+      "posts": [
+        {
+          "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
+          "published": "2026-11-30T21:00:00+09:00",
+          "channel_id": "baengnyeon"
+        },
+        {
+          "title": "가슴의 깃발을 지웠다 — 1936년 8월 25일, 동아일보가 사진을 고친 아침",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1936-son-kee-chung-erased-flag.html",
+          "published": "2026-11-30T19:00:00+09:00",
+          "channel_id": "baengnyeon"
+        },
+        {
+          "title": "12층에 사는 법 — 1971년 9월 28일, 여의도 시범아파트 호실 추첨",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1971-yeouido-model-apartment.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "baengnyeon"
+        },
+        {
+          "title": "12시 50분, 세계의 지붕 — 1977년 9월 15일, 에베레스트 정상",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1977-first-korean-everest-summit.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "baengnyeon"
+        },
+        {
+          "title": "일곱 해 만의 불 — 1978년 3월 1일, 고리 1호기가 100퍼센트가 된 새벽",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1978-gori-nuclear-reactor-unit-1.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "baengnyeon"
+        },
+        {
+          "title": "길에서 본 첫 화면 — 1956년 5월 12일, 텔레비전이 켜진 밤",
+          "link": "https://baengnyeon.blogspot.com/2026/11/1956-first-tv-broadcast.html",
+          "published": "2026-11-30T11:00:00+09:00",
+          "channel_id": "baengnyeon"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "hanjeom",
+      "name": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://hanjeom-siseon.blogspot.com",
+      "memo": "콩 전담 · 미술 감상",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 239,
+      "post_count": 38,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T23:00:00+09:00",
+      "posts": [
+        {
+          "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
+          "published": "2026-11-30T23:00:00+09:00",
+          "channel_id": "hanjeom"
+        },
+        {
+          "title": "산이 아닌 풀꽃 세 갈래, 국보 나주 신촌리 금동관 — 1917년 독널에서 나온 25.5센티미터",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/naju-sinchonri-gilt-bronze-crown-295.html",
+          "published": "2026-11-30T21:00:00+09:00",
+          "channel_id": "hanjeom"
+        },
+        {
+          "title": "두 겹의 항아리에 담은 처음, 국보 분청사기 인화국화문 태항아리 — 42.8센티미터",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/buncheong-placenta-jars-177.html",
+          "published": "2026-11-30T19:00:00+09:00",
+          "channel_id": "hanjeom"
+        },
+        {
+          "title": "천마총이라는 이름을 만든 그림, 국보 장니 천마도 — 자작나무 껍질 위의 75센티미터",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/cheonmachong-heavenly-horse-207.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "hanjeom"
+        },
+        {
+          "title": "두 여인의 무덤에서 나온 귀고리, 국보 경주 부부총 금귀걸이 — 8.7센티미터의 누금",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/bubuchong-gold-earrings-90.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "hanjeom"
+        },
+        {
+          "title": "33년 만에 다시 만난 얼굴, 국보 이제현 초상 — 177.3센티미터의 자찬",
+          "link": "https://hanjeom-siseon.blogspot.com/2026/11/ije-hyeon-portrait-110.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "hanjeom"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "jido",
+      "name": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://jido-name.blogspot.com",
+      "memo": "콩 전담 · 땅이름 기행",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 549,
+      "post_count": 28,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T21:00:00+09:00",
+      "posts": [
+        {
+          "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
+          "link": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
+          "published": "2026-11-30T21:00:00+09:00",
+          "channel_id": "jido"
+        },
+        {
+          "title": "'골'과 '실'과 '벌' — 땅이름에 남은 옛말 세 마디",
+          "link": "https://jido-name.blogspot.com/2026/11/gol-sil-beol-place-names.html",
+          "published": "2026-11-30T19:00:00+09:00",
+          "channel_id": "jido"
+        },
+        {
+          "title": "고개 하나가 국경이 되었다 — 철령·철령위, 1388년 봄",
+          "link": "https://jido-name.blogspot.com/2026/11/cheollyeong-pass-cheollyeongwi-1388.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "jido"
+        },
+        {
+          "title": "소금배가 오르던 강 — 목계나루·가흥창·충주, 남한강 수운의 마지막 포구",
+          "link": "https://jido-name.blogspot.com/2026/11/mokgye-naru-gaheungchang-chungju.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "jido"
+        },
+        {
+          "title": "여덟 도의 이름은 두 고을에서 왔다 — 충주·청주, 전주·나주, 함흥·경성",
+          "link": "https://jido-name.blogspot.com/2026/11/paldo-eight-provinces-two-towns.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "jido"
+        },
+        {
+          "title": "쇠바다인가 군성인가 — 가락국·금관·김해, 이름을 둘러싼 세 가지 설명",
+          "link": "https://jido-name.blogspot.com/2026/11/gimhae-garak-geumgwan-name.html",
+          "published": "2026-11-30T11:00:00+09:00",
+          "channel_id": "jido"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "butkkeut",
+      "name": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://butkkeut-anbu.blogspot.com",
+      "memo": "콩 전담 · 한문 고전 원문과 독음",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 272,
+      "post_count": 18,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T17:00:00+09:00",
+      "posts": [
+        {
+          "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "butkkeut"
+        },
+        {
+          "title": "이이는 떠나고 — 1583년, 우성전이 매일 적은 것",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/useongjeon-gyegap-ilrok-1583.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "butkkeut"
+        },
+        {
+          "title": "늦은 답장 — 19세기, 심상규가 지방 수령들에게 쓴 편지",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/simsanggyu-dusil-cheokdok.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "butkkeut"
+        },
+        {
+          "title": "초고 한 권 보고 온 길 — 1574년, 명으로 가던 허봉이 파주에서 이이를 만난 날",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/heobong-jocheongi-1574-yi-i.html",
+          "published": "2026-11-30T11:00:00+09:00",
+          "channel_id": "butkkeut"
+        },
+        {
+          "title": "지키지 못한 사람의 기록 — 1604년, 류성룡이 『징비록』 첫머리에 쓴 것",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/ryuseongryong-jingbirok-1604.html",
+          "published": "2026-11-30T09:00:00+09:00",
+          "channel_id": "butkkeut"
+        },
+        {
+          "title": "바다 건너 임금께 — 1599년, 포로가 된 강항이 일본에서 띄운 봉소",
+          "link": "https://butkkeut-anbu.blogspot.com/2026/11/ganghang-jeokjung-bongso-1599.html",
+          "published": "2026-11-30T07:00:00+09:00",
+          "channel_id": "butkkeut"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "bueok",
+      "name": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://bueok-records.blogspot.com",
+      "memo": "콩 전담 · 고조리서 식문화 아카이브 (11-29 개설)",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 194,
+      "post_count": 13,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T21:00:00+09:00",
+      "posts": [
+        {
+          "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
+          "link": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
+          "published": "2026-11-30T21:00:00+09:00",
+          "channel_id": "bueok"
+        },
+        {
+          "title": "보리 앞의 두 달 — 『농사직설』이 적은 ‘묵은 곡식과 새 곡식 사이’",
+          "link": "https://bueok-records.blogspot.com/2026/11/barley-hungry-season-1429.html",
+          "published": "2026-11-30T17:00:00+09:00",
+          "channel_id": "bueok"
+        },
+        {
+          "title": "배꽃이 필 때 빚는 술 — 이화주, 1429년 명 사신의 물목에 오른 열다섯 동이",
+          "link": "https://bueok-records.blogspot.com/2026/11/ihwaju-pear-blossom-wine.html",
+          "published": "2026-11-30T15:00:00+09:00",
+          "channel_id": "bueok"
+        },
+        {
+          "title": "솔잎 세 홉, 쌀가루 한 홉 — 1554년 나라가 나눠 준 흉년의 조리법",
+          "link": "https://bueok-records.blogspot.com/2026/11/pine-needle-gruel-1554.html",
+          "published": "2026-11-30T13:00:00+09:00",
+          "channel_id": "bueok"
+        },
+        {
+          "title": "눈 녹은 산의 첫 맛 — 입춘에 올라온 파싹과 산갓과 승검초",
+          "link": "https://bueok-records.blogspot.com/2026/11/ipchun-spring-greens.html",
+          "published": "2026-11-30T11:00:00+09:00",
+          "channel_id": "bueok"
+        },
+        {
+          "title": "한 해를 지키는 밤의 부엌 — 섣달그믐, 등불과 세찬의 기록",
+          "link": "https://bueok-records.blogspot.com/2026/11/jeseok-new-year-eve.html",
+          "published": "2026-11-30T09:00:00+09:00",
+          "channel_id": "bueok"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "stone",
+      "name": "돌에 새긴 문장",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://stone-sentences.blogspot.com",
+      "memo": "콩 전담 · 금석문 아카이브 (신설)",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 232,
+      "post_count": 3,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-12-01T00:42:03+09:00",
+      "posts": [
+        {
+          "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+          "link": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
+          "published": "2026-12-01T00:42:03+09:00",
+          "channel_id": "stone"
+        },
+        {
+          "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+          "link": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+          "published": "2026-12-01T00:23:49+09:00",
+          "channel_id": "stone"
+        },
+        {
+          "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
+          "link": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
+          "published": "2026-11-30T22:38:16+09:00",
+          "channel_id": "stone"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "yakbang",
+      "name": "약방의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://yakbang-records.blogspot.com",
+      "memo": "콩 전담 · 의서·약방 아카이브 (신설)",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 235,
+      "post_count": 2,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-12-01T00:25:04+09:00",
+      "posts": [
+        {
+          "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+          "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+          "published": "2026-12-01T00:25:04+09:00",
+          "channel_id": "yakbang"
+        },
+        {
+          "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
+          "link": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
+          "published": "2026-11-30T22:30:20+09:00",
+          "channel_id": "yakbang"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "cartpick",
+      "name": "카트픽",
+      "owner": "콩",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "url": "https://cartpick.tistory.com",
+      "memo": "쿠팡파트너스 · 이미지 가공 금지 규칙",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 739,
+      "post_count": 3,
+      "count_basis": "sitemap.xml 공개 글",
+      "latest_post_at": "2026-11-28T14:04:45+09:00",
+      "posts": [
+        {
+          "title": "장식 없이 꽉 찬 트리, 아웃팅 풍성 빽빽 1.5m",
+          "link": "https://cartpick.tistory.com/entry/aouting-fluffy-tree-1-5m",
+          "published": "2026-11-28T14:04:45+09:00",
+          "channel_id": "cartpick"
+        },
+        {
+          "title": "오래된 PC 살리기, 컬러풀 SSD SL500 240GB",
+          "link": "https://cartpick.tistory.com/entry/colorful-ssd-sl500-240gb",
+          "published": "2026-11-28T13:21:19+09:00",
+          "channel_id": "cartpick"
+        },
+        {
+          "title": "11월에도 들어오는 모기, 오프 미스트 177ml 2개 12,580원",
+          "link": "https://cartpick.tistory.com/entry/off-mist-mosquito-repellent-177ml",
+          "published": "2026-11-28T00:34:21+09:00",
+          "channel_id": "cartpick"
+        }
+      ],
+      "notes": [
+        "사이트맵 글 lastmod 최신 2026-11-28 14:04"
+      ],
+      "errors": []
+    },
+    {
+      "id": "desktools",
+      "name": "desktools.run",
+      "owner": "웅님",
+      "platform": "웹앱",
+      "platform_group": "웹앱·SNS",
+      "url": "https://desktools.run",
+      "memo": "GA4 10/31~11/27 활성 39명 · 평균 6분28초 · 이벤트 540건 · 애드센스 재심사 대기",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 203,
+      "post_count": null,
+      "count_basis": null,
+      "latest_post_at": null,
+      "posts": [],
+      "notes": [
+        "페이지 제목: desktools.run — Fast & Free Web Utilities",
+        "응답 207,947 bytes"
+      ],
+      "errors": []
+    },
+    {
+      "id": "pechamarket_com",
+      "name": "pechamarket.com",
+      "owner": "웅님",
+      "platform": "웹앱",
+      "platform_group": "웹앱·SNS",
+      "url": "https://pechamarket.com",
+      "memo": "신규 구축중",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 878,
+      "post_count": null,
+      "count_basis": null,
+      "latest_post_at": null,
+      "posts": [],
+      "notes": [
+        "페이지 제목: 폐차마켓 | 프리미엄 폐차 대행 서비스",
+        "응답 6,049 bytes"
+      ],
+      "errors": []
+    },
+    {
+      "id": "harunori",
+      "name": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "url": "https://blog.naver.com/mind-archive",
+      "memo": "374편+ · 웅님 직접 게시 (네이버는 직접만)",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 857,
+      "post_count": 373,
+      "count_basis": "네이버 글 목록 totalCount",
+      "latest_post_at": "2026-11-20T23:01:26+09:00",
+      "posts": [
+        {
+          "title": "아이와 함께 오리는 공주님 종이인형 | 무료 프린트 도안 공유",
+          "link": "https://blog.naver.com/mind-archive/224485336805?fromRss=true&trackingCode=rss",
+          "published": "2026-11-20T23:01:26+09:00",
+          "channel_id": "harunori"
+        },
+        {
+          "title": "반짝반짝 스타 종이인형 옷갈아입히기 | A4 도안 무료 공유",
+          "link": "https://blog.naver.com/mind-archive/224479611467?fromRss=true&trackingCode=rss",
+          "published": "2026-11-16T21:05:43+09:00",
+          "channel_id": "harunori"
+        },
+        {
+          "title": "공주 종이인형 도안 무료 다운로드 | 옷갈아입히기 A4 한 장",
+          "link": "https://blog.naver.com/mind-archive/224479608305?fromRss=true&trackingCode=rss",
+          "published": "2026-11-16T21:03:04+09:00",
+          "channel_id": "harunori"
+        },
+        {
+          "title": "[달빛 라디오] 늦가을 밤, 그저 따뜻한 차 한 잔이면 충분해요",
+          "link": "https://blog.naver.com/mind-archive/224464059638?fromRss=true&trackingCode=rss",
+          "published": "2026-11-04T21:00:00+09:00",
+          "channel_id": "harunori"
+        },
+        {
+          "title": "오늘 하루도 참 고생 많았습니다",
+          "link": "https://blog.naver.com/mind-archive/224462759888?fromRss=true&trackingCode=rss",
+          "published": "2026-11-03T22:00:00+09:00",
+          "channel_id": "harunori"
+        },
+        {
+          "title": "잠시 어깨의 힘을 빼보세요",
+          "link": "https://blog.naver.com/mind-archive/224462755638?fromRss=true&trackingCode=rss",
+          "published": "2026-11-03T14:00:00+09:00",
+          "channel_id": "harunori"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "clpecha",
+      "name": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "url": "https://blog.naver.com/clpecha",
+      "memo": "웅님 직접 게시 · 쇼츠 연동",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 883,
+      "post_count": 713,
+      "count_basis": "네이버 글 목록 totalCount",
+      "latest_post_at": "2026-11-30T07:00:00+09:00",
+      "posts": [
+        {
+          "title": "\"내 차에 압류나 저당이 걸려 있을까?\" 자동차등록원부 무료 열람 및 조회 발급 방법 1분 정리",
+          "link": "https://blog.naver.com/clpecha/224495160607?fromRss=true&trackingCode=rss",
+          "published": "2026-11-30T07:00:00+09:00",
+          "channel_id": "clpecha"
+        },
+        {
+          "title": "\"공업사에서 폐차 해준다는데 맡겨도 될까?\" 정비소 대행 폐차 시 손해 보는 이유 및 주의사항",
+          "link": "https://blog.naver.com/clpecha/224493718514?fromRss=true&trackingCode=rss",
+          "published": "2026-11-27T07:00:00+09:00",
+          "channel_id": "clpecha"
+        },
+        {
+          "title": "\"내 차가 4등급일까 5등급일까?\" 자동차 배출가스 등급 조회 방법 1분 확인 (전화/인터넷)",
+          "link": "https://blog.naver.com/clpecha/224488991521?fromRss=true&trackingCode=rss",
+          "published": "2026-11-25T07:00:00+09:00",
+          "channel_id": "clpecha"
+        },
+        {
+          "title": "\"미리 낸 자동차세 돌려받나요?\" 폐차 후 연납 자동차세 환급 및 환경개선부담금 정산 방법",
+          "link": "https://blog.naver.com/clpecha/224485333464?fromRss=true&trackingCode=rss",
+          "published": "2026-11-23T07:00:00+09:00",
+          "channel_id": "clpecha"
+        },
+        {
+          "title": "\"12월 사대문 디젤차 단속 시작?\" 배출가스 5등급 노후 경유차 운행제한 과태료 및 폐차 방법",
+          "link": "https://blog.naver.com/clpecha/224484056900?fromRss=true&trackingCode=rss",
+          "published": "2026-11-20T07:00:00+09:00",
+          "channel_id": "clpecha"
+        },
+        {
+          "title": "\"공동명의 50대 50인데 연락이 안 돼요\" 이혼, 연락 두절 공동명의 차량 폐차 서류 및 방법",
+          "link": "https://blog.naver.com/clpecha/224481055778?fromRss=true&trackingCode=rss",
+          "published": "2026-11-18T07:00:00+09:00",
+          "channel_id": "clpecha"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "kay",
+      "name": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "url": "https://kay-darakbang.blogspot.com",
+      "memo": "웅님 직접 운영",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 177,
+      "post_count": 14,
+      "count_basis": "Blogger 피드 totalResults",
+      "latest_post_at": "2026-11-30T22:12:25+09:00",
+      "posts": [
+        {
+          "title": "연말정산 미리보기 꿀팁 5가지: 12월 18일 전에 환급액 확인하는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/year-end-tax-preview-tips.html",
+          "published": "2026-11-30T22:12:25+09:00",
+          "channel_id": "kay"
+        },
+        {
+          "title": "겨울철 감기 예방 꿀팁 5가지: 추운 날씨에도 아프지 않는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/winter-cold-prevention-tips.html",
+          "published": "2026-11-28T08:25:16+09:00",
+          "channel_id": "kay"
+        },
+        {
+          "title": "겨울철 패딩 세탁·보관 꿀팁 5가지: 볼륨 살리고 냄새 잡는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/winter-padding-care-tips.html",
+          "published": "2026-11-27T23:15:08+09:00",
+          "channel_id": "kay"
+        },
+        {
+          "title": "겨울철 정전기 줄이는 꿀팁 5가지: 문고리 찌릿, 이제 안녕하는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/winter-static-electricity-tips.html",
+          "published": "2026-11-27T22:13:39+09:00",
+          "channel_id": "kay"
+        },
+        {
+          "title": "겨울철 전기장판·온수매트 안전하게 쓰는 꿀팁 5가지: 따뜻하게, 걱정 없이 자는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/winter-electric-mat-safety-tips.html",
+          "published": "2026-11-26T20:34:19+09:00",
+          "channel_id": "kay"
+        },
+        {
+          "title": "겨울철 가습기 관리 꿀팁 5가지: 건조한 방, 촉촉하게 지키는 방법",
+          "link": "https://kay-darakbang.blogspot.com/2026/11/winter-humidifier-care-tips.html",
+          "published": "2026-11-25T22:53:51+09:00",
+          "channel_id": "kay"
+        }
+      ],
+      "notes": [],
+      "errors": []
+    },
+    {
+      "id": "sajagu_insta",
+      "name": "사자구 인스타",
+      "owner": "콩",
+      "platform": "SNS",
+      "platform_group": "웹앱·SNS",
+      "url": "https://www.instagram.com/sajagu_com/",
+      "memo": "@sajagu_com · 로그인 벽이라 외부 확인 제한",
+      "status": "warn",
+      "http_status": 200,
+      "latency_ms": 298,
+      "post_count": null,
+      "count_basis": null,
+      "latest_post_at": null,
+      "posts": [],
+      "notes": [
+        "로그인 페이지로 리다이렉트 — 외부에서 공개 피드 확인 불가"
+      ],
+      "errors": []
+    },
+    {
+      "id": "sajagu_threads",
+      "name": "사자구 스레드",
+      "owner": "콩",
+      "platform": "SNS",
+      "platform_group": "웹앱·SNS",
+      "url": "https://www.threads.com/@sajagu_com/",
+      "memo": "@sajagu_com · 스레드",
+      "status": "ok",
+      "http_status": 200,
+      "latency_ms": 136,
+      "post_count": null,
+      "count_basis": null,
+      "latest_post_at": null,
+      "posts": [],
+      "notes": [
+        "공개 페이지 응답 확인 (글 수 미집계)"
+      ],
+      "errors": []
+    }
+  ],
+  "timeline": [
+    {
+      "channel_id": "stone",
+      "channel": "돌에 새긴 문장",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "아간이던 사람 — 단양 적성비로 『삼국사기』의 연도를 좁히다",
+      "link": "https://stone-sentences.blogspot.com/2026/12/danyang-jeokseongbi-550.html",
+      "published": "2026-12-01T00:42:03+09:00"
+    },
+    {
+      "channel_id": "yakbang",
+      "channel": "약방의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울 석 달은 닫아 두는 계절 — 『동의보감』 「내경편」이 옮긴 冬三月 閉藏",
+      "link": "https://yakbang-records.blogspot.com/2026/12/donguibogam-winter-three-months.html",
+      "published": "2026-12-01T00:25:04+09:00"
+    },
+    {
+      "channel_id": "stone",
+      "channel": "돌에 새긴 문장",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "이어서 닦게 하라 — 1550년, 임금이 써 내린 네 글자",
+      "link": "https://stone-sentences.blogspot.com/2026/12/sosu-seowon-plaque-1550.html",
+      "published": "2026-12-01T00:23:49+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "영녕사차고안부운(永寧寺次高按部韻) — 김신윤, 행각승처럼 묵은 두 밤",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/kim-sinyun-yeongnyeongsa.html",
+      "published": "2026-11-30T23:00:00+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "붉은 글씨 한 장 — 1547년, 아무도 쓰지 않은 벽서",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/yangjae-byeokseo-1547.html",
+      "published": "2026-11-30T23:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "예순 살의 기로소, 국보 기사계첩 — 다섯 장면과 열 사람의 얼굴",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/gisa-gyecheop-325.html",
+      "published": "2026-11-30T23:00:00+09:00"
+    },
+    {
+      "channel_id": "stone",
+      "channel": "돌에 새긴 문장",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "닳지 않은 231자 — 503년 포항 냉수리비에 새긴 일곱 왕의 판결",
+      "link": "https://stone-sentences.blogspot.com/2026/11/naengsu-ri-stele-503.html",
+      "published": "2026-11-30T22:38:16+09:00"
+    },
+    {
+      "channel_id": "yakbang",
+      "channel": "약방의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "약 달이는 물 한 동이 — 1613년 『동의보감』이 매긴 물의 등급",
+      "link": "https://yakbang-records.blogspot.com/2026/11/donguibogam-water-grades-1613.html",
+      "published": "2026-11-30T22:30:20+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "연말정산 미리보기 꿀팁 5가지: 12월 18일 전에 환급액 확인하는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/year-end-tax-preview-tips.html",
+      "published": "2026-11-30T22:12:25+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "몇 만 리인지 모릅니다 — 1010년, 강을 건너간 사신의 혀",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/hagongjin-1010.html",
+      "published": "2026-11-30T21:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "돌아오지 않는 다리 — 1968년 12월 23일, 336일 만에 건너온 82명",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1968-uss-pueblo-336-days.html",
+      "published": "2026-11-30T21:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "산이 아닌 풀꽃 세 갈래, 국보 나주 신촌리 금동관 — 1917년 독널에서 나온 25.5센티미터",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/naju-sinchonri-gilt-bronze-crown-295.html",
+      "published": "2026-11-30T21:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "바다가 우는 목 — 울돌목·명량, 진도와 해남 사이의 물길",
+      "link": "https://jido-name.blogspot.com/2026/11/uldolmok-myeongnyang-narrow-strait.html",
+      "published": "2026-11-30T21:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "사치한 음식이던 만두 — 1422년의 금단, 1670년의 조리법",
+      "link": "https://bueok-records.blogspot.com/2026/11/mandu-1422-1670.html",
+      "published": "2026-11-30T21:00:00+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "잡흥 其七(雜興 其七) — 최유청, 근심한 눈썹을 접어 두는 봄",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-7.html",
+      "published": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "도랑에 버린 임금 — 642년, 다섯 칼을 찬 사람",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/yeongaesomun-642.html",
+      "published": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "가슴의 깃발을 지웠다 — 1936년 8월 25일, 동아일보가 사진을 고친 아침",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1936-son-kee-chung-erased-flag.html",
+      "published": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "두 겹의 항아리에 담은 처음, 국보 분청사기 인화국화문 태항아리 — 42.8센티미터",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/buncheong-placenta-jars-177.html",
+      "published": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "'골'과 '실'과 '벌' — 땅이름에 남은 옛말 세 마디",
+      "link": "https://jido-name.blogspot.com/2026/11/gol-sil-beol-place-names.html",
+      "published": "2026-11-30T19:00:00+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "금상서소축산수도(金尙書所畜山水圖) — 홍간, 한 폭 그림에 천 리가 접혀 있다",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/hong-gan-geumsangseo-sansudo.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "나선은 어떤 나라요 — 1654년, 실록에 한 줄로 남은 원정",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/naseon-1654.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "12층에 사는 법 — 1971년 9월 28일, 여의도 시범아파트 호실 추첨",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1971-yeouido-model-apartment.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "천마총이라는 이름을 만든 그림, 국보 장니 천마도 — 자작나무 껍질 위의 75센티미터",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/cheonmachong-heavenly-horse-207.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "고개 하나가 국경이 되었다 — 철령·철령위, 1388년 봄",
+      "link": "https://jido-name.blogspot.com/2026/11/cheollyeong-pass-cheollyeongwi-1388.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "스무 해의 북행 — 1656년, 인평대군이 아들을 묻고 압록강을 건넌 날",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/inpyeongdaegun-yeondo-gihaeng-1656.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "보리 앞의 두 달 — 『농사직설』이 적은 ‘묵은 곡식과 새 곡식 사이’",
+      "link": "https://bueok-records.blogspot.com/2026/11/barley-hungry-season-1429.html",
+      "published": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "잡흥 其六(雜興 其六) — 최유청, 배는 채우고 마음은 비우는 법",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/choe-yucheong-japheung-6.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "활이 없다던 사수 — 1232년 처인성, 세 기록이 적은 한 사람",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/cheoinseong-1232.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "12시 50분, 세계의 지붕 — 1977년 9월 15일, 에베레스트 정상",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1977-first-korean-everest-summit.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "두 여인의 무덤에서 나온 귀고리, 국보 경주 부부총 금귀걸이 — 8.7센티미터의 누금",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/bubuchong-gold-earrings-90.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "소금배가 오르던 강 — 목계나루·가흥창·충주, 남한강 수운의 마지막 포구",
+      "link": "https://jido-name.blogspot.com/2026/11/mokgye-naru-gaheungchang-chungju.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "이이는 떠나고 — 1583년, 우성전이 매일 적은 것",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/useongjeon-gyegap-ilrok-1583.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "배꽃이 필 때 빚는 술 — 이화주, 1429년 명 사신의 물목에 오른 열다섯 동이",
+      "link": "https://bueok-records.blogspot.com/2026/11/ihwaju-pear-blossom-wine.html",
+      "published": "2026-11-30T15:00:00+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "휴대폰 사진 정리, 지우기 전에 백업부터 — 저장공간 비우는 순서",
+      "link": "https://sajagu.com/entry/%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%82%AC%EC%A7%84-%EC%A0%95%EB%A6%AC-%EC%A7%80%EC%9A%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%EB%B0%B1%EC%97%85%EB%B6%80%ED%84%B0-%E2%80%94-%EC%A0%80%EC%9E%A5%EA%B3%B5%EA%B0%84-%EB%B9%84%EC%9A%B0%EB%8A%94-%EC%88%9C%EC%84%9C",
+      "published": "2026-11-30T14:00:30+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "폐차 서류 준비물 — 등록증·번호판·위임장, 말소까지 한 번에 (119폐차)",
+      "link": "https://119pecha.tistory.com/191",
+      "published": "2026-11-30T14:00:22+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "춘일(春日) — 정지상, 해를 머금은 강이 황금빛",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/jeong-jisang-chunil.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "saryo",
+      "channel": "사료의 뒤편",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "바다에 묻으라 하신 임금 — 681년, 문무왕의 두 유언",
+      "link": "https://saryo-dwipyeon.blogspot.com/2026/11/munmuwang-681.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "일곱 해 만의 불 — 1978년 3월 1일, 고리 1호기가 100퍼센트가 된 새벽",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1978-gori-nuclear-reactor-unit-1.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "hanjeom",
+      "channel": "한 점의 시선",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "33년 만에 다시 만난 얼굴, 국보 이제현 초상 — 177.3센티미터의 자찬",
+      "link": "https://hanjeom-siseon.blogspot.com/2026/11/ije-hyeon-portrait-110.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "여덟 도의 이름은 두 고을에서 왔다 — 충주·청주, 전주·나주, 함흥·경성",
+      "link": "https://jido-name.blogspot.com/2026/11/paldo-eight-provinces-two-towns.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "늦은 답장 — 19세기, 심상규가 지방 수령들에게 쓴 편지",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/simsanggyu-dusil-cheokdok.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "솔잎 세 홉, 쌀가루 한 홉 — 1554년 나라가 나눠 준 흉년의 조리법",
+      "link": "https://bueok-records.blogspot.com/2026/11/pine-needle-gruel-1554.html",
+      "published": "2026-11-30T13:00:00+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "폐차 맡기기 전 업체 등록부터 — 폐차인수증명서와 말소 확인 (119폐차)",
+      "link": "https://119pecha.tistory.com/190",
+      "published": "2026-11-30T12:00:56+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "연말정산 의료비 세액공제, 12월에 몰아 쓰기 전에 확인할 3가지",
+      "link": "https://sajagu.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%9D%98%EB%A3%8C%EB%B9%84-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-12%EC%9B%94%EC%97%90-%EB%AA%B0%EC%95%84-%EC%93%B0%EA%B8%B0-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%A0-3%EA%B0%80%EC%A7%80",
+      "published": "2026-11-30T12:00:26+09:00"
+    },
+    {
+      "channel_id": "samhansigwigam",
+      "channel": "삼한시귀감 선독",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "강촌야흥(江村夜興) — 임규, 달 없는 밤에 들린 노래 한 가락",
+      "link": "https://samhansigwigam.blogspot.com/2026/11/im-gyu-gangchon-yaheung.html",
+      "published": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "channel_id": "baengnyeon",
+      "channel": "종이 위의 백년",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "길에서 본 첫 화면 — 1956년 5월 12일, 텔레비전이 켜진 밤",
+      "link": "https://baengnyeon.blogspot.com/2026/11/1956-first-tv-broadcast.html",
+      "published": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "channel_id": "jido",
+      "channel": "지도 위의 이름",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "쇠바다인가 군성인가 — 가락국·금관·김해, 이름을 둘러싼 세 가지 설명",
+      "link": "https://jido-name.blogspot.com/2026/11/gimhae-garak-geumgwan-name.html",
+      "published": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "초고 한 권 보고 온 길 — 1574년, 명으로 가던 허봉이 파주에서 이이를 만난 날",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/heobong-jocheongi-1574-yi-i.html",
+      "published": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "눈 녹은 산의 첫 맛 — 입춘에 올라온 파싹과 산갓과 승검초",
+      "link": "https://bueok-records.blogspot.com/2026/11/ipchun-spring-greens.html",
+      "published": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "자동차세 연납한 차, 폐차하면 남은 세금 돌려받는 방법 (119폐차)",
+      "link": "https://119pecha.tistory.com/189",
+      "published": "2026-11-30T10:00:39+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "로봇청소기 vs 무선 청소기, 뭘 먼저 살까? 집 구조로 고르는 기준",
+      "link": "https://sajagu.com/entry/robot-vacuum-vs-cordless-vacuum",
+      "published": "2026-11-30T10:00:37+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "지키지 못한 사람의 기록 — 1604년, 류성룡이 『징비록』 첫머리에 쓴 것",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/ryuseongryong-jingbirok-1604.html",
+      "published": "2026-11-30T09:00:00+09:00"
+    },
+    {
+      "channel_id": "bueok",
+      "channel": "부엌의 오래된 기록",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "한 해를 지키는 밤의 부엌 — 섣달그믐, 등불과 세찬의 기록",
+      "link": "https://bueok-records.blogspot.com/2026/11/jeseok-new-year-eve.html",
+      "published": "2026-11-30T09:00:00+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "《마인드셋》 3분 요약, \"너는 똑똑해\"가 아이를 망치는 이유",
+      "link": "https://sajagu.com/entry/mindset-3min-summary",
+      "published": "2026-11-30T08:00:29+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "검사 기간 지난 차, 과태료 얼마 붙고 폐차는 어떻게 될까 (119폐차)",
+      "link": "https://119pecha.tistory.com/188",
+      "published": "2026-11-30T08:00:27+09:00"
+    },
+    {
+      "channel_id": "butkkeut",
+      "channel": "붓끝의 안부",
+      "owner": "콩",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "바다 건너 임금께 — 1599년, 포로가 된 강항이 일본에서 띄운 봉소",
+      "link": "https://butkkeut-anbu.blogspot.com/2026/11/ganghang-jeokjung-bongso-1599.html",
+      "published": "2026-11-30T07:00:00+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"내 차에 압류나 저당이 걸려 있을까?\" 자동차등록원부 무료 열람 및 조회 발급 방법 1분 정리",
+      "link": "https://blog.naver.com/clpecha/224495160607?fromRss=true&trackingCode=rss",
+      "published": "2026-11-30T07:00:00+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "폐차 전 등록원부 3분 확인 — 갑부·을부에서 압류와 저당을 읽는 법 (119폐차)",
+      "link": "https://119pecha.tistory.com/187",
+      "published": "2026-11-30T06:00:39+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "휴대폰 화면을 TV로 — 스마트뷰·미라캐스트·크롬캐스트, 되는 것과 안 되는 것",
+      "link": "https://sajagu.com/entry/phone-screen-to-tv-smartview",
+      "published": "2026-11-30T06:00:14+09:00"
+    },
+    {
+      "channel_id": "119pecha",
+      "channel": "119폐차",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "번호판이 없거나 잃어버린 차, 폐차할 수 있을까? 분실신고부터 말소까지 순서 (119폐차)",
+      "link": "https://119pecha.tistory.com/186",
+      "published": "2026-11-30T04:00:34+09:00"
+    },
+    {
+      "channel_id": "sajagu",
+      "channel": "사자구닷컴",
+      "owner": "크림",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "연금저축·IRP 900만 원, 12월 31일 전에 채우면 세금 148만 원 돌려받습니다",
+      "link": "https://sajagu.com/entry/pension-savings-irp-tax-credit-900",
+      "published": "2026-11-30T04:00:27+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 건설기계(굴착기·지게차·덤프트럭) 폐차·등록말소 총정리 (30일 기한·번호판 반납·과태료)",
+      "link": "https://pechaboss.blogspot.com/2026/11/construction-machinery-registration-cancellation-guide-2026.html",
+      "published": "2026-11-29T15:00:00+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "정규식이 안 맞을 때: 전화번호·이메일 패턴을 눈으로 고치는 정규표현식 테스터 사용법",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/regex-tester-pattern-debug-guide.html",
+      "published": "2026-11-29T15:00:00+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 렌터카·리스차 폐차 총정리 (전손 부담·명의·정산·번호판 '허')",
+      "link": "https://pechaboss.blogspot.com/2026/11/rental-lease-car-scrapping-guide-2026_0330615704.html",
+      "published": "2026-11-29T10:00:00+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "엑셀 CSV를 JSON으로 바꾸는 법: 5,000행 0.26초, 서버 전송 없이",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/csv-to-json-convert-excel-guide.html",
+      "published": "2026-11-29T10:00:00+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 이륜차(오토바이) 폐차·사용폐지 신고 총정리 (번호판 반납·서류·과태료)",
+      "link": "https://pechaboss.blogspot.com/2026/11/motorcycle-scrapping-use-cancellation-guide-2026.html",
+      "published": "2026-11-29T07:00:00+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "받은 파일이 원본 그대로인지 확인하는 법: MD5·SHA-256 체크섬 검사",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/hash-generator-md5-sha256-checksum-guide.html",
+      "published": "2026-11-29T07:00:00+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "계약서·원고 두 벌 비교: 바뀐 줄만 골라 보는 텍스트 비교기 사용법",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/text-diff-compare-two-texts-guide.html",
+      "published": "2026-11-28T19:49:30+09:00"
+    },
+    {
+      "channel_id": "cartpick",
+      "channel": "카트픽",
+      "owner": "콩",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "장식 없이 꽉 찬 트리, 아웃팅 풍성 빽빽 1.5m",
+      "link": "https://cartpick.tistory.com/entry/aouting-fluffy-tree-1-5m",
+      "published": "2026-11-28T14:04:45+09:00"
+    },
+    {
+      "channel_id": "cartpick",
+      "channel": "카트픽",
+      "owner": "콩",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "오래된 PC 살리기, 컬러풀 SSD SL500 240GB",
+      "link": "https://cartpick.tistory.com/entry/colorful-ssd-sl500-240gb",
+      "published": "2026-11-28T13:21:19+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 DPF(저감장치) 부착 경유차 폐차 총정리 (장치 반납·보조금 회수·말소 주의사항)",
+      "link": "https://pechaboss.blogspot.com/2026/11/dpf-device-car-scrapping-return-guide-2026.html",
+      "published": "2026-11-28T11:58:07+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울철 감기 예방 꿀팁 5가지: 추운 날씨에도 아프지 않는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/winter-cold-prevention-tips.html",
+      "published": "2026-11-28T08:25:16+09:00"
+    },
+    {
+      "channel_id": "cartpick",
+      "channel": "카트픽",
+      "owner": "콩",
+      "platform": "티스토리",
+      "platform_group": "티스토리",
+      "title": "11월에도 들어오는 모기, 오프 미스트 177ml 2개 12,580원",
+      "link": "https://cartpick.tistory.com/entry/off-mist-mosquito-repellent-177ml",
+      "published": "2026-11-28T00:34:21+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울철 패딩 세탁·보관 꿀팁 5가지: 볼륨 살리고 냄새 잡는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/winter-padding-care-tips.html",
+      "published": "2026-11-27T23:15:08+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "마크다운 미리보기 사용법: 표·코드블록·중첩목록을 넣고 바로 확인하는 법",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/markdown-preview-table-code-guide.html",
+      "published": "2026-11-27T22:59:25+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울철 정전기 줄이는 꿀팁 5가지: 문고리 찌릿, 이제 안녕하는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/winter-static-electricity-tips.html",
+      "published": "2026-11-27T22:13:39+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 LPG 차량 폐차 절차 및 봄베(가스통) 처리 총정리 (LPG 개조 차량·보상금 차이까지)",
+      "link": "https://pechaboss.blogspot.com/2026/11/lpg-car-scrapping-tank-procedure-guide-2026.html",
+      "published": "2026-11-27T07:00:00+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"공업사에서 폐차 해준다는데 맡겨도 될까?\" 정비소 대행 폐차 시 손해 보는 이유 및 주의사항",
+      "link": "https://blog.naver.com/clpecha/224493718514?fromRss=true&trackingCode=rss",
+      "published": "2026-11-27T07:00:00+09:00"
+    },
+    {
+      "channel_id": "pechaboss",
+      "channel": "폐차대장 (폐차보스)",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "2026 자차보험 전손처리 vs 직접 폐차 손익 비교 (사고차 잔존물·보험금·환급 총정리)",
+      "link": "https://pechaboss.blogspot.com/2026/11/total-loss-insurance-vs-direct-scrapping-guide-2026.html",
+      "published": "2026-11-26T23:16:21+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울철 전기장판·온수매트 안전하게 쓰는 꿀팁 5가지: 따뜻하게, 걱정 없이 자는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/winter-electric-mat-safety-tips.html",
+      "published": "2026-11-26T20:34:19+09:00"
+    },
+    {
+      "channel_id": "desktoolsrun",
+      "channel": "데스크툴즈 블로그",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "색상 코드 변환기 사용법: HEX를 RGB·CMYK로 바꾸고 명암비 4.5:1 확인하기",
+      "link": "https://desktoolsrun.blogspot.com/2026/11/color-converter-hex-rgb-cmyk-guide.html",
+      "published": "2026-11-26T13:00:00+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "무료 프린트 도안 | 정글·사파리 동물 입체 종이 도안 (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-jungle-safari-animals-coloring-cutout-sheets.html",
+      "published": "2026-11-26T13:00:00+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "무료 프린트 도안 | 정원 곤충·나비 색칠공부 & 오리기 만들기 (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-garden-bugs-coloring-cutout-sheets.html",
+      "published": "2026-11-26T10:00:00+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "무료 프린트 도안 | 로봇·장난감 색칠공부 & 오리기 만들기 (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-robots-toys-coloring-cutout-sheets.html",
+      "published": "2026-11-26T07:00:00+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "Free Printable Cute Foods & Sweet Treats Coloring & Cutout Sheets (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-cute-foods-coloring-cutout-sheets.html",
+      "published": "2026-11-25T23:00:00+09:00"
+    },
+    {
+      "channel_id": "kay",
+      "channel": "케이의 다락방",
+      "owner": "웅님",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "겨울철 가습기 관리 꿀팁 5가지: 건조한 방, 촉촉하게 지키는 방법",
+      "link": "https://kay-darakbang.blogspot.com/2026/11/winter-humidifier-care-tips.html",
+      "published": "2026-11-25T22:53:51+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "무료 프린트 도안 | 별빛 공주 풀컬러 입체 종이인형 (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-starlight-princess-paper-doll-sheets.html",
+      "published": "2026-11-25T21:56:32+09:00"
+    },
+    {
+      "channel_id": "paperjoy",
+      "channel": "PaperJoy Printables",
+      "owner": "크림",
+      "platform": "블로그스팟",
+      "platform_group": "블로그스팟",
+      "title": "Free Printable Magical Friends Coloring & Cutout Sheets (A4 PDF)",
+      "link": "https://paperjoy-printables.blogspot.com/2026/11/free-printable-magical-friends-coloring-cutout-sheets.html",
+      "published": "2026-11-25T21:00:00+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"내 차가 4등급일까 5등급일까?\" 자동차 배출가스 등급 조회 방법 1분 확인 (전화/인터넷)",
+      "link": "https://blog.naver.com/clpecha/224488991521?fromRss=true&trackingCode=rss",
+      "published": "2026-11-25T07:00:00+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"미리 낸 자동차세 돌려받나요?\" 폐차 후 연납 자동차세 환급 및 환경개선부담금 정산 방법",
+      "link": "https://blog.naver.com/clpecha/224485333464?fromRss=true&trackingCode=rss",
+      "published": "2026-11-23T07:00:00+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "아이와 함께 오리는 공주님 종이인형 | 무료 프린트 도안 공유",
+      "link": "https://blog.naver.com/mind-archive/224485336805?fromRss=true&trackingCode=rss",
+      "published": "2026-11-20T23:01:26+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"12월 사대문 디젤차 단속 시작?\" 배출가스 5등급 노후 경유차 운행제한 과태료 및 폐차 방법",
+      "link": "https://blog.naver.com/clpecha/224484056900?fromRss=true&trackingCode=rss",
+      "published": "2026-11-20T07:00:00+09:00"
+    },
+    {
+      "channel_id": "clpecha",
+      "channel": "폐차마켓 네이버",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "\"공동명의 50대 50인데 연락이 안 돼요\" 이혼, 연락 두절 공동명의 차량 폐차 서류 및 방법",
+      "link": "https://blog.naver.com/clpecha/224481055778?fromRss=true&trackingCode=rss",
+      "published": "2026-11-18T07:00:00+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "반짝반짝 스타 종이인형 옷갈아입히기 | A4 도안 무료 공유",
+      "link": "https://blog.naver.com/mind-archive/224479611467?fromRss=true&trackingCode=rss",
+      "published": "2026-11-16T21:05:43+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "공주 종이인형 도안 무료 다운로드 | 옷갈아입히기 A4 한 장",
+      "link": "https://blog.naver.com/mind-archive/224479608305?fromRss=true&trackingCode=rss",
+      "published": "2026-11-16T21:03:04+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "캐피탈 저당권·할부 남은 차량 폐차 방법과 근저당 해지·차령초과말소 조건 총정리",
+      "link": "https://pechamarket.co.kr/capital-mortgage-release-car-scrapping-2026/",
+      "published": "2026-11-16T12:01:58+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "교통사고 대물 미수선 폐차와 고장차·침수차 처분 기준 총정리",
+      "link": "https://pechamarket.co.kr/accident-flood-broken-car-scrapping-2026/",
+      "published": "2026-11-15T14:38:06+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "법인 차량 폐차·폐업 법인차 말소 서류와 절차 총정리 (법인인감 없이 처리하는 법)",
+      "link": "https://pechamarket.co.kr/corporate-car-scrapping-documents-2026/",
+      "published": "2026-11-15T14:18:54+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "사망자 명의 상속폐차 절차·필요 서류 총정리 (상속포기·한정승인·협의분할까지)",
+      "link": "https://pechamarket.co.kr/inherited-car-scrapping-documents-guide-2026/",
+      "published": "2026-11-15T13:28:53+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "2026 노후경유차 4·5등급 조기폐차 지원금 조건 및 신청 절차 총정리",
+      "link": "https://pechamarket.co.kr/early-scrapping-subsidy-2026/",
+      "published": "2026-11-15T12:32:32+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "[달빛 라디오] 늦가을 밤, 그저 따뜻한 차 한 잔이면 충분해요",
+      "link": "https://blog.naver.com/mind-archive/224464059638?fromRss=true&trackingCode=rss",
+      "published": "2026-11-04T21:00:00+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "오늘 하루도 참 고생 많았습니다",
+      "link": "https://blog.naver.com/mind-archive/224462759888?fromRss=true&trackingCode=rss",
+      "published": "2026-11-03T22:00:00+09:00"
+    },
+    {
+      "channel_id": "harunori",
+      "channel": "하루놀이",
+      "owner": "웅님",
+      "platform": "네이버",
+      "platform_group": "웹앱·SNS",
+      "title": "잠시 어깨의 힘을 빼보세요",
+      "link": "https://blog.naver.com/mind-archive/224462755638?fromRss=true&trackingCode=rss",
+      "published": "2026-11-03T14:00:00+09:00"
+    },
+    {
+      "channel_id": "pechamarket_wp",
+      "channel": "폐차마켓 워드프레스",
+      "owner": "크림",
+      "platform": "워드프레스",
+      "platform_group": "워드프레스",
+      "title": "DPF 장착 차량 폐차 방법｜매연저감장치 반납과 보조금 환수",
+      "link": "https://pechamarket.co.kr/dpf-%ec%9e%a5%ec%b0%a9-%ec%b0%a8%eb%9f%89-%ed%8f%90%ec%b0%a8-%eb%b0%a9%eb%b2%95%ef%bd%9c%eb%a7%a4%ec%97%b0%ec%a0%80%ea%b0%90%ec%9e%a5%ec%b9%98-%eb%b0%98%eb%82%a9%ea%b3%bc-%eb%b3%b4%ec%a1%b0%ea%b8%88/",
+      "published": "2026-08-07T23:33:36+09:00"
+    }
+  ],
+  "notes": [
+    "티스토리 글 수는 sitemap.xml 의 공개 글 URL 수입니다 (Tistory /category 의 글 수와 일치).",
+    "블로그스팟 글 수는 Blogger 피드 openSearch:totalResults 값입니다.",
+    "워드프레스·네이버는 각각 WP REST X-WP-Total, 네이버 글 목록 totalCount 입니다.",
+    "웹앱·SNS 채널은 HTTP 응답 상태만 확인하며 글 수를 세지 않습니다.",
+    "모든 시각은 Asia/Seoul(KST) 기준이며, 제목의 HTML 엔티티는 디코딩해 표시합니다."
+  ]
+}
